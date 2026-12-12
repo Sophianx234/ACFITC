@@ -7,34 +7,40 @@ import { MdHealthAndSafety, MdVolunteerActivism } from "react-icons/md";
 
 const services = [
   {
-    icon: <FaPiggyBank className="text-7xl mx-auto text-gray-500" />,
-    title: "Make Donation",
-    description: "Accusantium dignissimos voluptas rem consequatur ratione illo sit quasi.",
-  },
-  {
-    icon: <MdHealthAndSafety className="text-7xl mx-auto text-gray-500" />,
-    title: "Medical Health",
-    description: "Praesentium magnam pariatur quae necessitatibus eligendi voluptate ducimus.",
-  },
-  {
     icon: <FaBowlRice className="text-7xl mx-auto text-gray-500" />,
-    title: "Food for the Poor",
-    description: "Accusantium dignissimos voluptas rem consequatur ratione illo sit quasi.",
-  },
-  {
-    icon: <FaHandsHelping className="text-7xl mx-auto text-gray-500" />,
-    title: "Help & Love",
-    description: "Accusantium dignissimos voluptas rem consequatur ratione illo sit quasi.",
+    title: "Community Iftar Program",
+    description:
+      "Distributing nutritious Ramadan meals and food packs for women, youth, the elderly, mosques, and public institutions.",
   },
   {
     icon: <GiReceiveMoney className="text-7xl mx-auto text-gray-500" />,
-    title: "Give To The Needy",
-    description: "Praesentium magnam pariatur quae necessitatibus eligendi voluptate ducimus.",
+    title: "Zakat al-Fitr (Eid Rice)",
+    description:
+      "Providing rice, oil, and cooking supplies during Eid to alleviate hardship and promote inclusivity in celebrations.",
+  },
+  {
+    icon: <FaHandsHelping className="text-7xl mx-auto text-gray-500" />,
+    title: "Cultural & Educational Outreach",
+    description:
+      "Seminars, workshops, and campaigns promoting Islamic heritage, education, and peaceful interfaith dialogue.",
+  },
+  {
+    icon: <MdHealthAndSafety className="text-7xl mx-auto text-gray-500" />,
+    title: "Emergency Relief",
+    description:
+      "Rapid humanitarian assistance for natural disasters, health needs, and communities facing urgent crises.",
+  },
+  {
+    icon: <FaPiggyBank className="text-7xl mx-auto text-gray-500" />,
+    title: "Zakat & Sadaqah",
+    description:
+      "Supporting structured charitable giving that funds food, health, and educational relief services.",
   },
   {
     icon: <MdVolunteerActivism className="text-7xl mx-auto text-gray-500" />,
-    title: "Volunteer",
-    description: "Accusantium dignissimos voluptas rem consequatur ratione illo sit quasi.",
+    title: "Membership & Partnerships",
+    description:
+      "Collaborating with individuals, institutions, and community partners to build sustainable programs.",
   },
 ];
 
@@ -45,7 +51,7 @@ export default function CharityServices() {
         {services.map((service, index) => (
           <div key={index}>
             {service.icon}
-            <h3 className="text-2xl font-bebas tracking-wide font-bold text-orange-600 mt-4 mb-2">{service.title}</h3>
+            <h3 className="text-2xl font-bebas tracking-wide font-bold text-[#237338] mt-4 mb-2">{service.title}</h3>
             <p className="text-gray-500 max-w-xs mx-auto">{service.description}</p>
           </div>
         ))}
