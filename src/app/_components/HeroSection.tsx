@@ -18,11 +18,11 @@ export default function HeroSection({
         }}
       >
         {bgOverlay && (
-          <div className="absolute inset-0 bg-gradient-to-br from-orange-950/30 to-orange-950/30 z-0"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-[#237338]/30 to-[#237338]/30 z-0"></div>
         )}
-        <div className="md:grid grid-cols-2 w-full h-full z-50 px-16">
+        <div className="flex flex-col justify-center md:grid grid-cols-2 w-full h-full z-50 px-6 md:px-16">
           <div className=" self-center">
-            <h2 className="text-4xl md:text-7xl font-bold text-orange-600 font-archivo mb-2 ">
+            <h2 className="text-4xl md:text-7xl font-bold text-[#237338] font-archivo mb-2 ">
               Education
             </h2>
             <p className="text-2xl font-semibold font-caveat">

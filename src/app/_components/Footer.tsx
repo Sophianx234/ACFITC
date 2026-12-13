@@ -3,7 +3,7 @@ import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/f
 
 export default function Footer() {
   return (
-    <footer className="bg-[#333333] pt-28 pb-32 text-[#999999] font-bold font-karla py-16 px-24">
+    <footer className="bg-[#333333] pt-16 md:pt-28 pb-16 md:pb-32 text-[#999999] font-bold font-karla px-6 md:px-24">
       {/* Main Content */}
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-[1fr_1fr_2fr] gap-12">
         
@@ -11,31 +11,33 @@ export default function Footer() {
         <div>
           <h3 className="text-white font-bold font-bebas tracking-wider text-xl mb-4">ABOUT US</h3>
           <p className="text-sm leading-relaxed ">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque facere
-            laudantium magnam voluptatum autem. Amet aliquid nesciunt veritatis
-            aliquam.
+            The African Center for Islamic Culture is a legally registered,
+            non-governmental, non-profit, and non-political organization founded
+            on April 26, 2018 to promote relief services, cultural awareness,
+            and sustainable development.
           </p>
         </div>
 
         {/* Features */}
         <div>
-          <h3 className="text-white font-bold font-bebas tracking-wider text-xl mb-4">FEATURES</h3>
+          <h3 className="text-white font-bold font-bebas tracking-wider text-xl mb-4">EXPLORE</h3>
           <ul className="space-y-2">
-            <li><a href="#" className="hover:text-white">About Us</a></li>
-            <li><a href="#" className="hover:text-white">Testimonials</a></li>
-            <li><a href="#" className="hover:text-white">Terms of Service</a></li>
-            <li><a href="#" className="hover:text-white">Privacy</a></li>
-            <li><a href="#" className="hover:text-white">Contact Us</a></li>
+            <li><a href="#mission" className="hover:text-white">Mission &amp; Vision</a></li>
+            <li><a href="#values" className="hover:text-white">Core Values</a></li>
+            <li><a href="#programs" className="hover:text-white">Programs</a></li>
+            <li><a href="#governance" className="hover:text-white">Governance</a></li>
+            <li><a href="#contact" className="hover:text-white">Contact Us</a></li>
           </ul>
         </div>
-<div className="pr-32">
+<div className="md:pr-32">
 
-        {/* Some Paragraph */}
+        {/* Accountability */}
         <div>
-          <h3 className="text-white font-bold font-bebas tracking-wider text-xl mb-4">SOME PARAGRAPH</h3>
+          <h3 className="text-white font-bold font-bebas tracking-wider text-xl mb-4">ACCOUNTABILITY</h3>
           <p className="text-sm leading-relaxed mb-6">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat nostrum
-            libero iusto dolorum vero atque aliquid.
+            Financed through donations, grants, and endowments, our financial
+            records are audited annually and all resources are dedicated solely
+            to our mission and programs.
           </p>
 
           {/* Newsletter */}
@@ -50,7 +52,7 @@ export default function Footer() {
             />
             <button
               type="submit"
-              className="bg-orange-500 hover:bg-orange-600 text-white px-5 rounded-r-md"
+              className="bg-[#237338] hover:bg-[#237338]/90 text-white px-5 rounded-r-md"
               >
               Subscribe
             </button>
@@ -72,7 +74,7 @@ export default function Footer() {
               </div>
       {/* Divider */}
       <div className="border-t border-[#999999] pt-12 mt-12 font-medium text-[#707070]  text-center ">
-        Copyright ©{new Date().getFullYear()} All rights reserved | <a href="#" className="text-[#999999] hover:text-white">African Center for Islam and Culture</a>
+        Copyright ©{new Date().getFullYear()} All rights reserved | <a href="#" className="text-[#999999] hover:text-white">African Center for Islamic Culture</a>
       </div>
     </footer>
   );
