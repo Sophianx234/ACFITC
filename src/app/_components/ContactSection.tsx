@@ -1,7 +1,6 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { FaCheck, FaCopy, FaWhatsapp } from "react-icons/fa";
 
 // Add the recipient WhatsApp number with country code (no "+" or spaces), e.g. "233501234567"
 const WHATSAPP_NUMBER = "";
@@ -22,8 +21,6 @@ export default function ContactSection() {
   const [organization, setOrganization] = useState("");
   const [purpose, setPurpose] = useState(PURPOSES[0]);
   const [message, setMessage] = useState("");
-  const [preparedText, setPreparedText] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
 
   const buildWhatsAppMessage = () => {
     const lines = [
@@ -55,16 +52,7 @@ export default function ContactSection() {
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const text = buildWhatsAppMessage();
-    setPreparedText(text);
-    setCopied(false);
     window.open(getWhatsAppUrl(text), "_blank", "noopener,noreferrer");
-  };
-
-  const handleCopy = async () => {
-    if (!preparedText) return;
-    await navigator.clipboard.writeText(preparedText);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
   };
 
   return (

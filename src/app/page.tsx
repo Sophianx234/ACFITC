@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import { useState } from "react";
 import { BiSolidQuoteAltLeft, BiSolidQuoteAltRight } from "react-icons/bi";
 import { FaFacebookF, FaLinkedinIn, FaTwitter } from "react-icons/fa";
 import AboutHistorySection from "./_components/AboutHistorySection";
@@ -20,8 +19,6 @@ import ProjectsSection from "./_components/ProjectsSection";
 import Slider from "./_components/SliderComponent";
 
 export default function HomePage() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
   return (
     <main
   className="font-sans bg-cover bg-center  bg-no-repeat h-screen w-full "
